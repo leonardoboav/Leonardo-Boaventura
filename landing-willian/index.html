@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willian Pinheiro · Assessor de Investimentos em Brasília</title>
+<meta name="description" content="Assessor de investimentos em Brasília, vinculado à Dotless, escritório credenciado à XP. Carteira montada por objetivo, política por escrito e acompanhamento próximo para investidores, empresários e famílias.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#080C13; --bg-2:#0D121B; --surface:#121927; --surface-2:#171F30;
+  --line:rgba(244,241,234,.09); --line-2:rgba(244,241,234,.16);
+  --ink:#F4F1EA; --ink-2:#B8B2A6; --ink-3:#8F8A80;
+  --bronze:#C99C64; --bronze-d:#B0895A; --champ:#D8C7A6; --bronze-txt:#7A5E30;
+  --cream:#F4F1EA; --cream-2:#EBE6DA; --dark:#1C1C1C; --dark-2:#4A473F;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Mulish",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:20px; --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{font-variant-numeric:lining-nums;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+.serif{font-family:var(--serif)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--bronze);color:var(--dark);padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+
+/* ---------- tipografia ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(36px,4.6vw,62px);line-height:1.05;letter-spacing:-.015em;margin:18px 0 0}
+.h2 em,.h1 em{font-style:italic;font-weight:400;color:var(--bronze)}
+.lead{color:var(--ink-2);font-size:18px;max-width:58ch}
+
+/* ---------- botões ---------- */
+.btn{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:15px;letter-spacing:.02em;padding:17px 30px;border-radius:999px;background:linear-gradient(135deg,#D9B27C,#B0895A);color:var(--dark);box-shadow:0 10px 40px -10px rgba(201,156,100,.55),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 50px -10px rgba(201,156,100,.7),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn .arr{transition:transform .25s}.btn:hover .arr{transform:translateX(5px)}
+.link{font-weight:600;font-size:15px;color:var(--champ);border-bottom:1px solid rgba(216,199,166,.35);padding-bottom:2px;transition:color .2s,border-color .2s}
+.link:hover{color:var(--bronze);border-color:var(--bronze)}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+.hdr.stuck{background:rgba(8,12,19,.78);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-color:var(--line)}
+.hwrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:14px}
+.mark{width:11px;height:11px;background:var(--bronze);transform:rotate(45deg);flex:none;box-shadow:0 0 18px rgba(201,156,100,.6)}
+.brand-name{display:block;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.1}
+.brand-sub{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a.nl{font-size:14px;font-weight:600;color:var(--ink-2);position:relative;transition:color .2s}
+.nav a.nl::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:var(--bronze);transition:width .25s}
+.nav a.nl:hover{color:var(--ink)}.nav a.nl:hover::after{width:100%}
+.wa{width:42px;height:42px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--champ);transition:.25s}
+.wa:hover{background:var(--bronze);color:var(--dark);border-color:var(--bronze)}
+.wa svg{width:19px;height:19px}
+.hcta{font-size:14px;font-weight:700;padding:11px 22px;border-radius:999px;background:var(--ink);color:var(--dark);transition:.25s}
+.hcta:hover{background:var(--bronze)}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:none;color:var(--ink);cursor:pointer}
+.burger span{display:block;width:18px;height:1.5px;background:currentColor;margin:5px auto;transition:.3s}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:170px 0 110px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+  radial-gradient(900px 600px at 82% 12%,rgba(201,156,100,.20),transparent 60%),
+  radial-gradient(700px 500px at 5% 90%,rgba(60,90,150,.16),transparent 60%),
+  var(--bg)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:72px 72px;
+  -webkit-mask-image:radial-gradient(ellipse 70% 70% at 70% 30%,#000 0%,transparent 75%);mask-image:radial-gradient(ellipse 70% 70% at 70% 30%,#000 0%,transparent 75%)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:72px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border:1px solid var(--line-2);border-radius:999px;background:rgba(255,255,255,.03);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--champ)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--bronze);box-shadow:0 0 0 4px rgba(201,156,100,.18)}
+.h1{font-family:var(--serif);font-weight:500;font-size:clamp(50px,7.4vw,108px);line-height:.98;letter-spacing:-.025em;margin:28px 0 30px}
+.h1 em{position:relative}
+.h1 em::after{content:"";position:absolute;left:2%;right:2%;bottom:.02em;height:.07em;border-radius:4px;background:linear-gradient(90deg,var(--bronze),transparent)}
+.hero-sub{font-size:19px;color:var(--ink-2);max-width:54ch;margin-bottom:42px}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:26px}
+.hero-note{font-size:13px;color:var(--ink-3)}
+
+.cred{position:relative;border-radius:28px;padding:34px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line-2);backdrop-filter:blur(8px);box-shadow:0 40px 90px -30px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08);overflow:hidden}
+.cred::before{content:"";position:absolute;width:320px;height:320px;right:-120px;top:-120px;border-radius:50%;background:radial-gradient(circle,rgba(201,156,100,.28),transparent 65%)}
+.cred-top{display:flex;align-items:center;gap:20px;position:relative}
+.mono{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:30px;font-weight:600;color:var(--dark);background:linear-gradient(135deg,#E3C595,#B0895A);box-shadow:0 8px 30px -8px rgba(201,156,100,.7)}
+.cred-eb{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);font-weight:700}
+.cred-name{display:block;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1.1;margin:2px 0}
+.cred-role{font-size:13px;color:var(--ink-3)}
+.spark{display:block;width:100%;height:74px;margin:26px 0 8px;position:relative}
+.spark path.ln{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 2.4s .5s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.cred ul{position:relative;border-top:1px solid var(--line);margin-top:6px}
+.cred li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink-2)}
+.cred li:last-child{border-bottom:0;padding-bottom:0}
+.cred li .mark{width:7px;height:7px;box-shadow:none}
+
+.strip{border-block:1px solid var(--line);background:var(--bg-2)}
+.strip-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 24px;padding:26px 0}
+.strip-in span{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink-3);white-space:nowrap}
+.strip-in .mark{width:7px;height:7px;box-shadow:none;background:var(--bronze-d)}
+
+/* ---------- seções ---------- */
+section.sec{padding:130px 0;position:relative}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:48px;flex-wrap:wrap;margin-bottom:68px}
+.sec-head .h2{max-width:20ch}
+
+/* personas */
+.personas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.persona{position:relative;padding:38px 34px 34px;border-radius:var(--r);background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--line);transition:transform .35s,border-color .35s;overflow:hidden}
+.persona::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--bronze),transparent);transform:scaleX(.2);transform-origin:left;transition:transform .5s}
+.persona:hover{transform:translateY(-6px);border-color:var(--line-2)}.persona:hover::after{transform:scaleX(1)}
+.persona .num{font-family:var(--serif);font-size:15px;color:var(--bronze);letter-spacing:.1em}
+.persona h3{font-family:var(--serif);font-weight:500;font-size:34px;line-height:1.1;margin:14px 0 22px}
+.dor{color:var(--ink-3);font-size:15.5px;padding-bottom:22px;margin-bottom:22px;border-bottom:1px dashed var(--line-2)}
+.sol{font-size:16px;color:var(--ink-2)}
+.sol strong{display:block;font-family:var(--serif);font-size:22px;font-weight:600;color:var(--champ);margin-bottom:4px}
+
+/* método */
+.metodo{background:var(--bg-2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.step{padding:0 38px 0 0}
+.step+.step{padding-left:38px;border-left:1px solid var(--line)}
+.step-n{font-family:var(--serif);font-size:clamp(80px,9vw,128px);line-height:.9;font-weight:400;background:linear-gradient(180deg,var(--bronze),rgba(201,156,100,.08));-webkit-background-clip:text;background-clip:text;color:transparent}
+.step-rule{display:flex;align-items:center;gap:12px;margin:22px 0 24px}
+.step-rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line-2),transparent)}
+.step h3{font-family:var(--serif);font-weight:500;font-size:32px;line-height:1.1;margin-bottom:14px}
+.step p{color:var(--ink-2);font-size:16px}
+
+/* papel (seção clara) */
+.papel{background:var(--cream);color:var(--dark)}
+.papel .eyebrow{color:var(--bronze-txt)}
+.papel .h2 em{color:var(--bronze-txt)}
+.papel-top{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:64px}
+.papel-top p{color:var(--dark-2);font-size:18px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.col{background:#fff;border-radius:24px;padding:42px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 30px 60px -35px rgba(60,45,20,.35);border:1px solid rgba(28,28,28,.06)}
+.col.alt{background:var(--dark);color:var(--ink);border-color:transparent}
+.col h3{font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.1;margin-bottom:26px;display:flex;align-items:center;gap:14px}
+.col h3 .mark{box-shadow:none;background:var(--bronze-d)}
+.col li{display:flex;gap:16px;padding:17px 0;border-top:1px solid rgba(28,28,28,.1);font-size:16px;color:var(--dark-2)}
+.col.alt li{border-color:var(--line);color:var(--ink-2)}
+.col li svg{flex:none;width:20px;height:20px;margin-top:4px;color:var(--bronze-txt)}
+.col.alt li svg{color:var(--bronze)}
+.nota{margin-top:36px;padding:26px 30px;border-left:3px solid var(--bronze-d);background:rgba(176,137,90,.1);border-radius:0 14px 14px 0;color:var(--dark-2);font-size:15px;max-width:none}
+
+/* casa */
+.casa{background:radial-gradient(800px 500px at 100% 0%,rgba(201,156,100,.10),transparent 60%),var(--bg)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.card{grid-column:span 2;position:relative;padding:34px 32px 36px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);overflow:hidden;transition:transform .35s,border-color .35s,background .35s}
+.card:hover{transform:translateY(-6px);border-color:rgba(201,156,100,.45);background:var(--surface-2)}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px 160px at var(--mx,80%) var(--my,0%),rgba(201,156,100,.16),transparent 70%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card.big{grid-column:span 3}.card.full{grid-column:span 6}
+.card .cn{font-family:var(--serif);font-size:54px;line-height:1;font-weight:400;color:rgba(201,156,100,.55);margin-bottom:34px;display:flex;justify-content:space-between;align-items:flex-start}
+.card .cn svg{width:30px;height:30px;color:var(--champ);opacity:.8}
+.card h3{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.15;margin-bottom:12px}
+.card p{color:var(--ink-2);font-size:15.5px}
+.casa-cta{display:flex;flex-wrap:wrap;align-items:center;gap:30px;margin-top:60px}
+
+/* sobre */
+.sobre{background:var(--bg-2)}
+.sobre-card{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center;padding:56px;border-radius:32px;background:linear-gradient(135deg,var(--surface),var(--bg));border:1px solid var(--line);position:relative;overflow:hidden}
+.sobre-card::before{content:"";position:absolute;width:520px;height:520px;left:-200px;bottom:-260px;border-radius:50%;background:radial-gradient(circle,rgba(201,156,100,.16),transparent 65%)}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:24px;display:grid;place-items:center;text-align:center;background:linear-gradient(160deg,#1B2438,#0B0F18);border:1px solid var(--line-2);overflow:hidden}
+.portrait::before{content:"";position:absolute;inset:14px;border:1px solid rgba(201,156,100,.35);border-radius:16px}
+.portrait .wp{font-family:var(--serif);font-size:clamp(92px,11vw,150px);font-weight:500;line-height:1;background:linear-gradient(180deg,#E8CE9F,#9E7B4A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.portrait .cap{position:absolute;left:0;right:0;bottom:30px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--champ);font-weight:700}
+.sobre-t{font-family:var(--serif);font-weight:500;font-size:clamp(44px,5vw,70px);line-height:1;margin:16px 0 26px}
+.sobre-p{color:var(--ink-2);margin-bottom:18px}
+.sobre-cred{display:flex;align-items:center;gap:12px;margin:30px 0 22px;padding-top:26px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--ink-3)}
+.sobre-cred .mark{width:8px;height:8px;box-shadow:none}
+
+/* CTA */
+.cta{background:radial-gradient(900px 520px at 50% 0%,rgba(201,156,100,.22),transparent 65%),var(--bg);text-align:center;overflow:hidden}
+.cta .eyebrow::before{display:none}
+.cta h2{font-family:var(--serif);font-weight:500;font-size:clamp(42px,6vw,86px);line-height:1;letter-spacing:-.02em;max-width:17ch;margin:22px auto 24px}
+.cta h2 em{font-style:italic;font-weight:400;color:var(--bronze)}
+.cta .lead{margin:0 auto 70px;text-align:center}
+.tempos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left;margin-bottom:64px}
+.tempo{padding:30px;border-radius:var(--r);border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.tempo .head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.tempo .head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line-2),transparent)}
+.tempo h3{font-family:var(--serif);font-weight:600;font-size:25px;line-height:1.15;margin-bottom:8px}
+.tempo p{color:var(--ink-2);font-size:15px}
+.cta-acao{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:30px}
+.cta-nota{margin-top:44px;color:var(--ink-3);font-size:14px;max-width:80ch;margin-inline:auto}
+.cta-nota strong{color:var(--ink-2);font-weight:600}
+.cta-nota a{color:var(--champ);border-bottom:1px solid rgba(216,199,166,.35)}
+
+/* footer */
+.foot{background:#05080D;border-top:1px solid var(--line);padding:90px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.3fr .9fr 1.5fr 1fr;gap:48px}
+.fb{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.fb span.n{font-family:var(--serif);font-size:26px;font-weight:600}
+.ml{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--ink-3)}
+.ml.h{color:var(--bronze);margin-bottom:20px}
+.foot p,.foot li,.foot a{font-size:14.5px;color:var(--ink-2)}
+.foot a:hover{color:var(--bronze)}
+.foot-desc{margin-top:18px;max-width:34ch}
+.socs{display:flex;gap:10px;margin-top:22px}
+.soc{width:42px;height:42px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;transition:.25s}
+.soc:hover{background:var(--bronze);border-color:var(--bronze);color:var(--dark)!important}
+.soc svg{width:18px;height:18px}
+.atend li{display:flex;gap:12px;margin-bottom:14px}
+.atend .mark{width:7px;height:7px;margin-top:9px;box-shadow:none}
+.atend strong{color:var(--ink);font-weight:600}
+.atend small{display:block;color:var(--ink-3);font-size:13px}
+.map{padding:22px;border-radius:16px;border:1px solid var(--line-2);background:linear-gradient(160deg,var(--surface),var(--bg));background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:26px 26px}
+.map b{display:block;font-family:var(--serif);font-size:19px;color:var(--ink);margin:10px 0 4px}
+.map p{font-size:13px}
+.foot-legal{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;margin-top:64px;padding-top:44px;border-top:1px solid var(--line)}
+.foot-legal li{margin-bottom:8px;font-size:14px}
+.logos{display:flex;align-items:center;gap:28px;margin-top:24px}
+.logos a{opacity:.7;transition:opacity .2s}.logos a:hover{opacity:1}
+.logos img{height:28px;width:auto;display:block}
+.ouv span{color:var(--ink-3);margin-right:4px}
+.aviso{margin-top:50px;padding-top:30px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.75;color:var(--ink-3);max-width:110ch}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.spark path.ln{stroke-dashoffset:0}html{scroll-behavior:auto}}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;border-radius:6px}
+
+/* responsivo */
+@media(max-width:1020px){
+  .hero-grid,.papel-top,.sobre-card,.foot-legal{grid-template-columns:1fr}
+  .hero{padding-top:140px}
+  .personas,.tempos{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:56px}
+  .step,.step+.step{padding:0;border:0}
+  .cols{grid-template-columns:1fr}
+  .bento{grid-template-columns:repeat(2,1fr)}.card,.card.big,.card.full{grid-column:span 1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .sobre-card{padding:32px}
+  .portrait{max-width:340px;aspect-ratio:1}
+  .nav{position:fixed;inset:76px 0 auto 0;flex-direction:column;align-items:flex-start;gap:0;padding:12px 24px 28px;background:rgba(8,12,19,.97);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;pointer-events:none;transition:.3s}
+  .nav.open{transform:none;opacity:1;pointer-events:auto}
+  .nav a.nl{padding:16px 0;width:100%;border-bottom:1px solid var(--line);font-size:17px}
+  .nav a.nl::after{display:none}
+  .nav .wa{display:none}
+  .hcta{margin-top:20px}
+  .burger{display:block}
+}
+@media(max-width:640px){
+  body{font-size:16px}
+  section.sec{padding:84px 0}
+  .bento,.foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:44px}
+  .col{padding:28px}
+  .cred{padding:26px}
+  .strip-in{gap:12px 24px}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hwrap">
+    <a href="#topo" class="brand">
+      <span class="mark"></span>
+      <span><span class="brand-name">Willian Pinheiro</span><span class="brand-sub">Assessor de Investimentos · Dotless</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a class="nl" href="#papel">Meu papel</a>
+      <a class="nl" href="#metodo">Método</a>
+      <a class="nl" href="https://personal-brand-navy.vercel.app/confianca.html">Confiança</a>
+      <a class="nl" href="#sobre">Sobre</a>
+      <a class="nl" href="#contato">Contato</a>
+      <a class="wa" href="https://wa.me/5561999700333?text=Ol%C3%A1%2C%20Willian.%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20planejamento%20patrimonial." target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0 12 12 0 0 0 1.6 17.9L0 24l6.3-1.6A12 12 0 0 0 12 24a12 12 0 0 0 8.5-20.5ZM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8Zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.2 2.8c0 1.6 1.2 3.2 1.3 3.4.2.2 2.300 3.500 5.600 4.900 2 .8 2.800.9 3.800.8.600-.1 1.800-.7 2.100-1.500.3-.7.3-1.300.2-1.500-.1-.1-.3-.2-.6-.4Z"/></svg>
+      </a>
+      <a class="hcta" href="https://personal-brand-navy.vercel.app/formulario.html">Começar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill rv"><i></i>Assessoria de investimentos · Brasília/DF</span>
+      <h1 class="h1 rv d1">Seu patrimônio merece um <em>método</em>.</h1>
+      <p class="hero-sub rv d2">Assessoria de investimentos pela Dotless, escritório credenciado à XP. Carteira montada por objetivo, política por escrito e acompanhamento próximo. Online em todo o Brasil, presencial em Brasília.</p>
+      <div class="hero-actions rv d3">
+        <a href="https://personal-brand-navy.vercel.app/formulario.html" class="btn">Começar meu diagnóstico <span class="arr">→</span></a>
+      </div>
+    </div>
+    <aside class="cred rv d3" aria-label="Willian Pinheiro, assessor de investimentos">
+      <div class="cred-top">
+        <div class="mono" aria-hidden="true">WP</div>
+        <div>
+          <span class="cred-eb">Quem conduz</span>
+          <span class="cred-name">Willian Pinheiro</span>
+          <span class="cred-role">Assessor de Investimentos · Dotless · Brasília/DF</span>
+        </div>
+      </div>
+      <svg class="spark" viewBox="0 0 400 74" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C99C64" stop-opacity=".35"/><stop offset="1" stop-color="#C99C64" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path d="M0 64 C40 60 60 56 90 50 S140 52 170 40 S230 44 260 28 S330 20 400 6 V74 H0Z" fill="url(#g)"/>
+        <path class="ln" d="M0 64 C40 60 60 56 90 50 S140 52 170 40 S230 44 260 28 S330 20 400 6" fill="none" stroke="#C99C64" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <ul>
+        <li><span class="mark"></span>Economista pelo IDP</li>
+        <li><span class="mark"></span>Pós-graduação em dados pela XP</li>
+        <li><span class="mark"></span>Atendimento reservado, sob sigilo</li>
+        <li><span class="mark"></span>Online no Brasil · presencial em Brasília</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <span><i class="mark"></i>Dotless · Credenciada à XP</span>
+    <span><i class="mark"></i>Política por escrito</span>
+    <span><i class="mark"></i>Carteira por objetivo</span>
+    <span><i class="mark"></i>Online no Brasil</span>
+    <span><i class="mark"></i>Presencial em Brasília</span>
+  </div>
+</div>
+
+<!-- PARA QUEM É -->
+<section class="sec" id="para-quem">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><div class="eyebrow">Para quem é</div>
+      <h2 class="h2">Feito para quem ganha bem e quer <em>estrutura</em>.</h2></div>
+    </div>
+    <div class="personas">
+      <article class="persona rv">
+        <span class="num">01</span>
+        <h3>Investidor</h3>
+        <p class="dor">Já investe por conta própria, mas no improviso; renda alta e patrimônio desorganizado.</p>
+        <p class="sol"><strong>Organizado:</strong> estrutura que trabalha por objetivo, sem exigir seu tempo. Cada real com função.</p>
+      </article>
+      <article class="persona rv d1">
+        <span class="num">02</span>
+        <h3>Empresário / sócio</h3>
+        <p class="dor">Ganhos que oscilam e patrimônio pessoal exposto aos riscos do negócio.</p>
+        <p class="sol"><strong>Protegido:</strong> separação entre pessoa, empresa e bens; previsibilidade no caixa.</p>
+      </article>
+      <article class="persona rv d2">
+        <span class="num">03</span>
+        <h3>Família / sucessão</h3>
+        <p class="dor">Patrimônio construído ao longo da vida, mas com sucessão sempre adiada.</p>
+        <p class="sol"><strong>Sucessão resolvida:</strong> holding e transição planejada em vida, com menos imposto e atrito.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="sec metodo" id="metodo">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><div class="eyebrow">Como funciona</div>
+      <h2 class="h2">Três tempos. Sem <em>surpresas</em>.</h2></div>
+    </div>
+    <div class="steps">
+      <div class="step rv">
+        <div class="step-n">01</div>
+        <div class="step-rule"><span class="mark"></span></div>
+        <h3>Diagnóstico honesto</h3>
+        <p>Entendemos sua renda, seus bens, seus objetivos e seus riscos. O ponto de partida real e transparente: se eu não for a pessoa certa, você sai sabendo disso.</p>
+      </div>
+      <div class="step rv d1">
+        <div class="step-n">02</div>
+        <div class="step-rule"><span class="mark"></span></div>
+        <h3>Estrutura clara</h3>
+        <p>Apresentamos a estrutura: a política de investimento por escrito e, quando o caso pede, as frentes da casa para a parte jurídica, tributária e contábil. Nada é apresentado sem o porquê: cada alternativa explicada no seu ritmo, e a decisão final é sua.</p>
+      </div>
+      <div class="step rv d2">
+        <div class="step-n">03</div>
+        <div class="step-rule"><span class="mark"></span></div>
+        <h3>Acompanhamento de verdade</h3>
+        <p>Você decide, e eu conduzo a execução com você. Revisamos periodicamente: o plano se ajusta quando a sua vida muda, e não vira relatório entregue e esquecido.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEU PAPEL -->
+<section class="sec papel" id="papel">
+  <div class="wrap">
+    <div class="papel-top">
+      <div class="rv"><div class="eyebrow">Meu papel</div>
+      <h2 class="h2">Uma porta, e a casa inteira <em>atrás dela</em>.</h2></div>
+      <p class="rv d1">Sou assessor de investimentos. Isso define o que eu conduzo com as minhas mãos, e não define o que você consegue resolver comigo. O que não é meu, é da casa. E eu abro a porta.</p>
+    </div>
+    <div class="cols">
+      <div class="col rv">
+        <h3><span class="mark"></span>Comigo, direto</h3>
+        <ul>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10.5 4 4 8-9"/></svg>Entender o seu momento: renda, bens, reserva, objetivos e o risco que você suporta.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10.5 4 4 8-9"/></svg>A política de investimento por escrito, com alocação ajustada ao seu perfil e ao prazo de cada objetivo.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10.5 4 4 8-9"/></svg>A conta e a custódia na XP, no seu nome, e a execução conforme a sua ordem.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10.5 4 4 8-9"/></svg>Acompanhamento próximo e revisão quando a sua vida muda, não quando o mercado grita.</li>
+        </ul>
+      </div>
+      <div class="col alt rv d1">
+        <h3><span class="mark"></span>Com a casa, e eu levo você</h3>
+        <ul>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12m-5-5 5 5-5 5"/></svg>Planejamento financeiro: o plano de patrimônio sob medida.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12m-5-5 5 5-5 5"/></svg>Holding e sucessão: estrutura societária para proteger e perpetuar.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12m-5-5 5 5-5 5"/></svg>Empresarial: caixa, custos e a separação saudável entre PJ e PF.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12m-5-5 5 5-5 5"/></svg>Contabilidade e BPO: a rotina fiscal terceirizada.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota rv">Assessor tem papel definido em lei, e não é o mesmo de um consultor de valores mobiliários: são registros distintos, e a mesma pessoa não acumula os dois. Eu sou assessor. O que fica fora do meu papel não fica fora do seu alcance: a casa planeja, estrutura e cuida da rotina, e eu levo você até lá.</p>
+  </div>
+</section>
+
+<!-- A CASA -->
+<section class="sec casa" id="casa">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><div class="eyebrow">A casa</div>
+      <h2 class="h2">Uma estrutura inteira atrás de uma <em>pessoa só</em>.</h2></div>
+      <p class="lead rv d1" style="max-width:44ch">Sou assessor vinculado à Dotless, escritório credenciado à XP Investimentos. Você fala comigo. Atrás de mim, seis frentes.</p>
+    </div>
+    <div class="bento">
+      <article class="card big rv">
+        <div class="cn">01<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m12 7 1.6 3.4L17 11l-2.600 2.400.7 3.600L12 15.200 8.900 17l.7-3.600L7 11l3.400-.6z"/></svg></div>
+        <h3>Planejamento Financeiro</h3>
+        <p>Plano de patrimônio sob medida: diagnóstico, metas, orçamento, reserva e diretrizes.</p>
+      </article>
+      <article class="card big rv d1">
+        <div class="cn">02<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 9 11l4 4 8-9"/><path d="M15 6h6v6"/></svg></div>
+        <h3>Assessoria de Investimentos</h3>
+        <p>Política por escrito, alocação ajustada ao perfil e ao prazo, custódia na XP.</p>
+      </article>
+      <article class="card rv">
+        <div class="cn">03<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16v-4m4 4V8m4 8v-6"/></svg></div>
+        <h3>Consultoria Empresarial</h3>
+        <p>Caixa, custos, dashboards e separação saudável entre PJ e PF para o sócio.</p>
+      </article>
+      <article class="card rv d1">
+        <div class="cn">04<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div>
+        <h3>Holding e Patrimonial</h3>
+        <p>Estrutura societária para proteger e perpetuar patrimônio, com olhar tributário.</p>
+      </article>
+      <article class="card rv d2">
+        <div class="cn">05<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg></div>
+        <h3>Contabilidade e BPO</h3>
+        <p>Terceirização da rotina contábil e fiscal: folha, obrigações, relatórios.</p>
+      </article>
+      <article class="card full rv d3">
+        <div class="cn">06<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.500"/><path d="M11 18h2"/></svg></div>
+        <h3>Plataforma</h3>
+        <p>App para acompanhar o patrimônio em tempo real.</p>
+      </article>
+    </div>
+    <div class="casa-cta rv">
+      <a href="https://personal-brand-navy.vercel.app/formulario.html" class="btn">Começar meu diagnóstico <span class="arr">→</span></a>
+      <a class="link" href="https://dotless.com.br" target="_blank" rel="noopener noreferrer">Conhecer a Dotless →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sec sobre" id="sobre">
+  <div class="wrap">
+    <div class="sobre-card rv">
+      <div class="portrait" aria-hidden="true">
+        <span class="wp">WP</span>
+        <span class="cap">Willian Pinheiro</span>
+      </div>
+      <div style="position:relative">
+        <div class="eyebrow">Quem conduz</div>
+        <h2 class="sobre-t">Willian Pinheiro</h2>
+        <p class="sobre-p">Economista pelo IDP e pós-graduado em ciência de dados pela XP, une a análise de dados à disciplina de quem opera o mercado. A imersão em renda variável e inteligência financeira lhe ensinou uma verdade simples: ganhar dinheiro é uma coisa; estruturá-lo é outra. É essa lacuna que ele resolve, hoje como assessor de investimentos vinculado à Dotless, conduzindo pessoalmente cada carteira, do primeiro retrato à execução. Disciplina antes de produto.</p>
+        <p class="sobre-p">O atendimento é presencial em Brasília e online em todo o Brasil. Acompanhamento próximo, com uma estrutura que preserva a continuidade do que foi construído.</p>
+        <div class="sobre-cred"><span class="mark"></span>Assessor de Investimentos · Dotless</div>
+        <a class="link" href="https://www.linkedin.com/in/willpin/" target="_blank" rel="noopener noreferrer">Perfil profissional no LinkedIn →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="sec cta" id="contato">
+  <div class="wrap">
+    <div class="eyebrow rv">Próximo passo</div>
+    <h2 class="rv d1">O primeiro passo é uma <em>conversa</em> reservada.</h2>
+    <p class="lead rv d2">Sem compromisso. Você sai dela sabendo exatamente onde está e o que fazer primeiro.</p>
+    <div class="tempos">
+      <div class="tempo rv"><div class="head"><span class="mark"></span></div><h3>Raio-x do seu momento</h3><p>Onde o seu patrimônio está hoje, em números.</p></div>
+      <div class="tempo rv d1"><div class="head"><span class="mark"></span></div><h3>O que a casa pode fazer</h3><p>Quais frentes da Dotless fazem sentido para o seu caso.</p></div>
+      <div class="tempo rv d2"><div class="head"><span class="mark"></span></div><h3>Clareza sobre holding e sucessão</h3><p>Se a estrutura faz sentido, e quem da casa conduz.</p></div>
+    </div>
+    <div class="cta-acao rv">
+      <a href="https://personal-brand-navy.vercel.app/formulario.html" class="btn">Começar meu diagnóstico <span class="arr">→</span></a>
+      <a class="link" href="https://wa.me/5561999700333?text=Ol%C3%A1%2C%20Willian.%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20planejamento%20patrimonial." target="_blank" rel="noopener noreferrer">Prefiro falar direto no WhatsApp →</a>
+    </div>
+    <p class="cta-nota rv">Cerca de 4 minutos · o Willian analisa e retorna pessoalmente em até 1 dia útil · atendimento presencial no <strong>Brasília Trade Center</strong>, Asa Norte · <a href="https://www.google.com/maps/search/?api=1&query=Bras%C3%ADlia+Trade+Center+SCN+Quadra+1+Bloco+C+Asa+Norte+Bras%C3%ADlia+DF+70655-775" target="_blank" rel="noopener noreferrer">Ver no mapa →</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="fb"><span class="mark"></span><span class="n">Willian Pinheiro</span></div>
+        <div class="ml">Assessor de Investimentos</div>
+        <p class="foot-desc">Assessoria de investimentos pela Dotless, escritório credenciado à XP. Brasília e online.</p>
+      </div>
+      <div>
+        <div class="ml h">Contato</div>
+        <a href="https://personal-brand-navy.vercel.app/privacidade.html">Política de Privacidade</a>
+        <div class="socs">
+          <a class="soc" href="mailto:willianpinheiro.dotless@gmail.com" aria-label="E-mail" title="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          <a class="soc" href="https://www.linkedin.com/in/willpin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.500 3A2 2 0 1 0 4.500 7a2 2 0 0 0 0-4ZM3 9h3v12H3zm6 0h3v1.700c.5-1 1.800-2 3.700-2 3.500 0 4.300 2.300 4.300 5.300V21h-3v-6c0-1.500 0-3.300-2-3.300s-2.300 1.500-2.300 3.200V21H9z"/></svg></a>
+          <a class="soc" href="https://www.instagram.com/willpm0" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg></a>
+          <a class="soc" href="https://github.com/WillPin" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.500 11.500 0 0 0-3.600 22.400c.6.1.8-.3.8-.6v-2c-3.200.7-3.900-1.500-3.900-1.500-.5-1.300-1.300-1.700-1.300-1.700-1-.7.1-.7.1-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.800 1.300 3.400 1 .1-.8.4-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.200.7.800.6A11.500 11.500 0 0 0 12 .5Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <div class="ml h">Atendimento</div>
+        <ul class="atend">
+          <li><span class="mark"></span><span><strong>Online</strong>, em todo o Brasil</span></li>
+          <li><span class="mark"></span><span><strong>Presencial</strong>, Brasília Trade Center<small>SCN Q. 1, Bloco C · Sala 1708-1711, 17º andar · Asa Norte, Brasília/DF · CEP 70655-775</small></span></li>
+          <li><span class="mark"></span><span><strong>Horários flexíveis</strong>, mediante agendamento</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ml h">Localização</div>
+        <div class="map">
+          <span class="mark"></span>
+          <b>Brasília Trade Center</b>
+          <p>SCN Q. 1, Bloco C · Sala 1708-1711<br>Asa Norte · Brasília/DF</p>
+        </div>
+        <a style="display:inline-block;margin-top:14px;color:var(--champ)" href="https://www.google.com/maps/search/?api=1&query=Bras%C3%ADlia+Trade+Center+SCN+Quadra+1+Bloco+C+Asa+Norte+Bras%C3%ADlia+DF+70655-775" target="_blank" rel="noopener noreferrer">Ver no mapa →</a>
+      </div>
+    </div>
+
+    <div class="foot-legal">
+      <div>
+        <div class="ml h">Identificação</div>
+        <ul>
+          <li>Willian Pinheiro · Assessor de Investimento (AAI) · Res. CVM 178/2023</li>
+          <li>Dotless Assessoria de Investimento Ltda. · CNPJ 62.513.016/0001-55</li>
+          <li>Escritório credenciado à XP Investimentos CCTVM S.A.</li>
+        </ul>
+        <div class="logos">
+          <a href="https://dotless.com.br" target="_blank" rel="noopener noreferrer"><img src="https://personal-brand-navy.vercel.app/assets/parceiros/dotless-branco.png" alt="Dotless Assessoria de Investimento" loading="lazy"></a>
+          <a href="https://www.xpi.com.br" target="_blank" rel="noopener noreferrer"><img src="https://personal-brand-navy.vercel.app/assets/parceiros/xp-branco.webp" alt="XP Investimentos" loading="lazy"></a>
+        </div>
+      </div>
+      <div class="ouv">
+        <div class="ml h">Ouvidoria e canais</div>
+        <ul>
+          <li><span>Dotless:</span> <a href="mailto:contato@dotless.com.br">contato@dotless.com.br</a></li>
+          <li><span>Ouvidoria XP:</span> <a href="tel:08007223730">0800 722 3730</a></li>
+          <li><span>CVM:</span> <a href="https://www.gov.br/cvm">gov.br/cvm</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="aviso">Investimentos envolvem riscos e podem resultar em perdas patrimoniais, inclusive maiores que o capital aplicado em produtos alavancados. Rentabilidade passada não representa garantia de rentabilidade futura. No modelo transacional, a XP Investimentos e seus assessores podem ser remunerados pela distribuição de produtos. O assessor de investimentos não presta consultoria de valores mobiliários nem administra carteira: essas atividades são privativas de profissionais com registro próprio na CVM. Nada neste site constitui recomendação de investimento ou oferta de valores mobiliários.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var hdr=document.getElementById('hdr'),nav=document.getElementById('nav'),b=document.getElementById('burger');
+  function s(){hdr.classList.toggle('stuck',window.scrollY>12)}
+  s();addEventListener('scroll',s,{passive:true});
+  b.addEventListener('click',function(){var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(e){io.observe(e)});
+  document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(ev){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')})});
+})();
+</script>
+</body>
+</html>
