@@ -1,0 +1,10 @@
+{
+  "nicho": "generico",
+  "slots": [
+    {"slot": "hero", "papel": "cliente-ou-atmosfera", "queries": ["small business interior natural light"]},
+    {"slot": "detalhe", "papel": "banco-detalhe", "queries": ["hands working close up craft"]},
+    {"slot": "textura", "papel": "banco-detalhe", "queries": ["paper texture neutral", "concrete wall texture"]}
+  ],
+  "evitar": ["pessoas posando como equipe", "marcas visíveis"],
+  "regras_extras": ["Crie um arquivo nichos/<nicho>.json novo para cada tipo de negócio atendido."]
+}

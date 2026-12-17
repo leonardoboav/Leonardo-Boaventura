@@ -1,0 +1,11 @@
+{
+  "nicho": "advocacia",
+  "slots": [
+    {"slot": "hero", "papel": "cliente-ou-atmosfera", "queries": ["modern office building architecture glass", "law office interior natural light", "city skyline dusk"], "nota": "Ideal: foto real do escritório. Banco só como atmosfera (arquitetura, luz), nunca pessoas posando como equipe."},
+    {"slot": "detalhe-documentos", "papel": "banco-detalhe", "queries": ["hands signing document close up", "fountain pen paper desk", "books shelf library warm light"]},
+    {"slot": "detalhe-reuniao", "papel": "banco-detalhe", "queries": ["empty meeting room table daylight", "notebook coffee desk minimal"]},
+    {"slot": "cidade", "papel": "banco-local", "queries": ["Goiania cidade", "downtown street architecture"], "nota": "Trocar 'Goiania' pela cidade do negócio."}
+  ],
+  "evitar": ["martelo de juiz", "balança da justiça", "aperto de mão", "pessoas sorrindo posando de advogados", "pilhas de dinheiro", "algemas"],
+  "regras_extras": ["OAB: sem imagem que sugira promessa de resultado ou captação.", "Pessoas de banco nunca aparecem como equipe, sócios ou clientes do escritório."]
+}

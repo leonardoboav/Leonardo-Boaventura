@@ -1,0 +1,11 @@
+{
+  "nicho": "barbearia",
+  "slots": [
+    {"slot": "hero", "papel": "cliente-ou-atmosfera", "queries": ["barber shop interior vintage chair", "barber chair leather mirror"]},
+    {"slot": "detalhe-navalha", "papel": "banco-detalhe", "queries": ["straight razor close up", "barber tools scissors comb"]},
+    {"slot": "detalhe-barba", "papel": "banco-detalhe", "queries": ["beard trim close up hands", "shaving foam brush"]},
+    {"slot": "textura", "papel": "banco-detalhe", "queries": ["dark leather texture", "wood grain dark texture"]}
+  ],
+  "evitar": ["modelos sorrindo para a câmera como se fossem clientes do local", "logos de marcas de produto visíveis"],
+  "regras_extras": []
+}

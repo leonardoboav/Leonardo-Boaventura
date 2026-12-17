@@ -22,9 +22,10 @@ As referências são **padrões extraídos**, não cópias. Para exemplos concre
 2. **Coletar referências reais** no mapa de galerias (4 a 8 exemplos, links guardados, princípios anotados). Se a rede ou o navegador não alcançar as galerias, diga isso; não invente o que viu.
 3. **Classificar o negócio** (software, produto, serviço, lugar físico). Isso decide fotos vs. UI real, efeitos e densidade. Tabela em `layout-e-composicao.md`.
 4. **Propor a direção** (tom, tipografia, paleta, disposição, a marca da tela) e montar o plano da página. Em mudança grande, espere o ok.
-5. **Construir** respeitando layout, movimento e piso de qualidade.
-6. **Verificar renderizado** em 1440, 1024, 768 e 390 de largura. Use o navegador do Playwright já instalado no ambiente, ou o `impeccable shot` se o Impeccable estiver instalado.
-7. **Entregar** com antes/depois em screenshot, as referências usadas (com link), e o que ficou de fora e por quê.
+5. **Imagens.** Antes de construir, use a skill `imagens`: fotos do cliente primeiro, banco só para detalhe, e nenhum slot vazio. Sem imagem, a página perde credibilidade.
+6. **Construir** respeitando layout, movimento e piso de qualidade.
+7. **Verificar renderizado** em 1440, 1024, 768 e 390 de largura. Use o navegador do Playwright já instalado no ambiente, ou o `impeccable shot` se o Impeccable estiver instalado.
+8. **Entregar** com antes/depois em screenshot, as referências usadas (com link), e o que ficou de fora e por quê.
 
 ## Regras que valem sempre
 

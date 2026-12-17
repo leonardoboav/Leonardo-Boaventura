@@ -1,0 +1,11 @@
+{
+  "nicho": "lava-rapido",
+  "slots": [
+    {"slot": "hero", "papel": "cliente-ou-atmosfera", "queries": ["car wash foam close up", "car detailing glossy paint reflection"]},
+    {"slot": "detalhe-espuma", "papel": "banco-detalhe", "queries": ["soap foam car hood", "water droplets car paint"]},
+    {"slot": "detalhe-roda", "papel": "banco-detalhe", "queries": ["wheel cleaning brush close up", "tire shine detail"]},
+    {"slot": "detalhe-polimento", "papel": "banco-detalhe", "queries": ["car polishing microfiber", "waxing car hand"]}
+  ],
+  "evitar": ["carros com marca ou placa legíveis", "fotos de oficina que não sejam lavagem"],
+  "regras_extras": []
+}
